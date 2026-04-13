@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <!-- NAVBAR  -->
+    <nav aria-label="Navigation principale">
+        <a href="#accueil" class="nav-logo">A.Koffi</a>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#work">Travail</a></li>
+            <li><a href="#cv">CV</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!--  HERO -->
+    <header id="accueil" role="banner">
+        <span class="hero-badge">Portfolio · Développeur Web</span>
+        <h1 class="hero-title"><br />Magoury <br><span>Daniel elie jean philippe</span></h1>
+        <p class="hero-sub">Developpeur full stack
+        </p>
+        <div class="hero-btns">
+            <a href="#work" class="btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn-outline">Me contacter</a>
+        </div>
+    </header>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>À propos</h2>
+        <hr />
+        <br />
+
+        <p>
+            Développeur web passionné basé à <strong>Abidjan, Côte d'Ivoire</strong>, je crée des interfaces
+            élégantes et fonctionnelles en combinant un sens aigu du design avec des compétences techniques
+            solides en HTML, CSS et JavaScript.
+        </p>
+        <br />
+        <p>
+            Mon approche : écouter les besoins, prototyper rapidement et livrer des produits qui font la
+            différence pour les utilisateurs comme pour les clients.
+        
+
+        <figure>
+            <video width="520" controls aria-label="Présentation vidéo du portfolio">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                Votre navigateur ne supporte pas la balise vidéo.
+            </video>
+            <figcaption> Présentation rapide en vidéo</figcaption>
+        </figure>
+    </section>
+
+
+    <!-- WORK -->
+    <section id="work">
+        <h2>Travail</h2>
+        <hr />
+        <br />
+        <p>Voici une sélection de mes projets récents :</p>
+        <br />
+
+        <article>
+            <h3>&#128722; E-Commerce Abidjan</h3>
+            <p>Plateforme de vente en ligne pour artisans locaux avec paiement mobile.</p>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+            </ul>
+            <p><a href="#">Voir le projet &rarr;</a></p>
+        </article>
+
+        <br />
+
+    <!--CV — HTML pur, zéro CSS -->
+    <section id="cv">
+        <h2>Curriculum Vitæ</h2>
+        <hr />
+        <br />
+
+        <h3>Expériences professionnelles</h3>
+        <br />
+        <table border="1" cellpadding="8" cellspacing="0" width="700">
+            <caption><strong>Postes occupés</strong></caption>
+            <thead>
+                <tr>
+                    <th scope="col">Poste</th>
+                    <th scope="col">Entreprise</th>
+                    <th scope="col">Période</th>
+                    <th scope="col">Lieu</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Développeur Front-End</td>
+                    <td>TechHub Abidjan</td>
+                    <td>2023 &ndash; présent</td>
+                    <td>Abidjan, CI</td>
+                </tr>
+                <tr>
+                    <td>Intégrateur Web</td>
+                    <td>Agence Numérik</td>
+                    <td>2021 &ndash; 2023</td>
+                    <td>Abidjan, CI</td>
+                </tr>
+                
+            </tbody>
+        </table>
+
+        <br />
+
+        <h3>Formation académique</h3>
+        <br />
+        <table border="1" cellpadding="8" cellspacing="0" width="700">
+            <caption><strong>Diplômes obtenus</strong></caption>
+            <thead>
+                <tr>
+                    <th scope="col">Diplôme</th>
+                    <th scope="col">Établissement</th>
+                    <th scope="col">Année</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Licence Informatique</td>
+                    <td>IUT université &ndash; Abidjan</td>
+                    <td>2020</td>
+                </tr>
+               
+            </tbody>
+        </table>
+
+        <br />
+
+        <h3>Compétences techniques</h3>
+        <ul>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React.js</li>
+            <li>Git &amp; GitHub</li>
+        </ul>
+
+        <br />
+        <p>&#128196; <a href="cv-Magoury-daniel.pdf" download>Télécharger mon CV complet (PDF)</a></p>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <hr />
+        <br />
+
+        <address>
+            <strong>Amani Koffi</strong><br />
+            Abidjan, Côte d'Ivoire<br />
+            &#9993; <a href="mailto:amani@portfolio.ci">amani@portfolio.ci</a><br />
+            &#128222; <a href="tel:+2250700000000">+225 07 49 69 11 73 ET 01 50 08 97 59</a><br />
+            <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> |
+            <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </address>
+
+        <br />
+        <h3>Envoyez-moi un message</h3>
+        <br />
+
+        <form action="#" method="post">
+
+            <label for="prenom">Prénom :</label><br />
+            <input type="text" id="prenom" name="prenom" placeholder="Jean" required autocomplete="given-name"
+                size="30" />
+            <br /><br />
+
+            <label for="nom">Nom :</label><br />
+            <input type="text" id="nom" name="nom" placeholder="Dupont" required autocomplete="family-name" size="30" />
+            <br /><br />
+
+            <label for="email">Adresse e-mail :</label><br />
+            <input type="email" id="email" name="email" placeholder="jean@exemple.com" required autocomplete="email"
+                size="30" />
+            <br /><br />
+
+            <label for="sujet">Sujet :</label><br />
+            <select id="sujet" name="sujet" required>
+                <option value="" disabled selected>&mdash; Choisissez un sujet &mdash;</option>
+                <option value="projet">Proposition de projet</option>
+                <option value="stage">Offre de stage</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="autre">Autre</option>
+            </select>
+            <br /><br />
+
+            <label for="message">Message :</label><br />
+            <textarea id="message" name="message" rows="6" cols="40"
+                placeholder="Décrivez votre projet ou votre demande…" required></textarea>
+            <br /><br />
+
+            <button type="submit">Envoyer le message &rarr;</button>
+
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <span class="footer-logo">M.daniel</span>
+
+        <nav aria-label="Liens du pied de page">
+            <ul class="footer-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#work">Travail</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer-copy">&copy; 2026 Magoury daniel elie jean philippe &mdash; Tous droits réservés.</p>
+    </footer>
+
+</body>
+
+</html>
